@@ -13,7 +13,7 @@ Remove from users account using increaseBalance(-amount)
 Remove from cashboxes using payFromBoxes(amount)
 Eject card, return to terminal default screen
 
-Steps for lodging cash
+**Steps for lodging cash**
 Insert card
 Check if card is in the database
 Enter pin
